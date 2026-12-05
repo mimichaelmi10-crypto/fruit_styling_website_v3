@@ -1,0 +1,169 @@
+/* עיצוב ייחודי לדף הבית */
+.hero {
+    text-align: center;
+    --hero-photo: url('../assets/images/barperot.jpg');
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background: radial-gradient(ellipse at center, #30493a, #1c3026);
+    display: grid;
+    align-content: center;
+    justify-items: center;
+    min-height: clamp(380px, 75vw, 650px);
+    color: white;
+    padding: 80px 20px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+
+.hero::before {
+    content: "";
+    position: absolute;
+    z-index: -2;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: min(100%, 840px);
+    aspect-ratio: 4 / 3;
+    background: var(--hero-photo) center / contain no-repeat;
+    /* מעבר רך מהצילום אל הרקע מכל ארבעת הצדדים. */
+    mask-image:
+        linear-gradient(to right, transparent, black 14%, black 86%, transparent),
+        linear-gradient(to bottom, transparent, black 11%, black 89%, transparent);
+    mask-composite: intersect;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(20, 35, 28, 0.24), rgba(20, 35, 28, 0.66) 24%, rgba(20, 35, 28, 0.72) 72%, rgba(20, 35, 28, 0.33));
+}
+
+.hero h1 {
+    font-size: clamp(1.9rem, 5.5vw, 2.8rem);
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: clamp(1rem, 3.5vw, 1.3rem);
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: white;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #a00000;
+    transform: translateY(-3px);
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.feature-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+.feature-card .icon {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.slideshow-container {
+    margin: 35px 0;
+    text-align: center;
+    background: linear-gradient(135deg, #fff3e6, #fbe3dc);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.slideshow-container h2 {
+    color: var(--primary-color);
+    margin-bottom: 5px;
+}
+
+.slider-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px 0 0;
+}
+
+.slide {
+    width: min(280px, 100%);
+    height: 220px;
+    flex-shrink: 0;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+    transition: transform 0.3s;
+}
+
+.slide:hover {
+    transform: scale(1.05);
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.95);
+    transition: filter 0.3s;
+}
+
+.slide img:hover {
+    filter: brightness(1.15);
+}
+
+#design-gallery .slider-wrapper {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    overflow-x: auto;
+    padding: 16px 0 12px;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+}
+
+#design-gallery .slider-wrapper::-webkit-scrollbar {
+    display: none;
+}
+
+#design-gallery .slide {
+    width: min(280px, 75%);
+    height: clamp(170px, 45vw, 220px);
+    scroll-snap-align: start;
+}
+
+#design-gallery .slide:hover {
+    transform: none;
+}
+
+#design-gallery .slide img {
+    display: block;
+    filter: none;
+}

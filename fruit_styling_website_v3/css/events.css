@@ -1,0 +1,108 @@
+/* עיצוב קטלוגים וסליידר תמונות מתחלפות */
+.product-grid {
+    display: flex;
+    flex-wrap: wrap;        /* מאפשר לכרטיסים לרדת שורה אוטומטית כשנגמר המקום */
+    gap: 25px;              /* רווח אחיד ושווה בין כרטיסייה לכרטיסייה */
+    justify-content: center; /* מרכוז הכרטיסיות באמצע העמוד, כולל בשורות חלקיות */
+    margin-top: 20px;
+}
+
+.product-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+    display: flex;
+    flex-direction: column;
+    
+    /* הגדרת גודל קבוע ומדויק לכל כרטיסייה */
+    width: 280px;           
+    min-height: 420px;      /* מבטיח שכל הכרטיסיות יהיו באותו גובה בדיוק */
+    flex-shrink: 0;         /* מונע מהכרטיסיות להתכווץ בכוח */
+}
+
+.product-card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    transition: filter 0.3s;
+}
+
+.product-card img:hover {
+    filter: brightness(1.1);
+}
+
+.product-info {
+    padding: 15px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.product-info h3 {
+    color: var(--primary-color);
+    margin-bottom: 8px;
+}
+
+.product-info .price {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: var(--secondary-color);
+    margin: 10px 0;
+}
+
+.slideshow-container {
+    margin: 35px 0;
+    text-align: center;
+    background: linear-gradient(135deg, #fff3e6, #fbe3dc);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.slideshow-container h2 {
+    color: var(--primary-color);
+    margin-bottom: 5px;
+}
+
+.slider-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px 0 0;
+}
+
+.slide {
+    width: min(280px, 100%);
+    height: 220px;
+    flex-shrink: 0;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+    transition: transform 0.3s;
+}
+
+.slide:hover {
+    transform: scale(1.05);
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.95);
+    transition: filter 0.3s;
+}
+
+.slide img:hover {
+    filter: brightness(1.15);
+}
+

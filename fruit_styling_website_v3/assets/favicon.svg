@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>מגש פירות — הודפרי</title>
+  <rect width="64" height="64" rx="16" fill="#fff8f0"/>
+  <ellipse cx="32" cy="46" rx="27" ry="12" fill="#8b0000"/>
+  <ellipse cx="32" cy="43" rx="25" ry="10" fill="#f2d59b"/>
+  <path d="M10 37 31 12 43 42c-11 9-25 6-33-5Z" fill="#2e8b57"/>
+  <path d="M14 36 30 18 39 40c-9 5-18 3-25-4Z" fill="#ef5960"/>
+  <path d="m25 29 1 3m6 2 1 3m-13-2 2 2" stroke="#52282b" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="44" cy="31" r="12" fill="#f68b1f" stroke="#fff1cd" stroke-width="2"/>
+  <path d="M44 22v18m-8-13 16 8m-16 0 16-8" stroke="#fff1cd" stroke-width="2"/>
+  <path d="M44 18c1-7 6-10 13-8-1 7-6 10-13 8Z" fill="#2e8b57"/>
+  <g fill="#743d86" stroke="#fff8f0" stroke-width="1.2">
+    <circle cx="40" cy="43" r="5"/>
+    <circle cx="49" cy="43" r="5"/>
+    <circle cx="44.5" cy="50" r="5"/>
+  </g>
+</svg>

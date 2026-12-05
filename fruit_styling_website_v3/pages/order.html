@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>טופס הזמנה -הודפרי</title>
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/order.css">
+</head>
+<body>
+    <header>
+        <a href="../index.html" class="logo">
+            <span class="logo-icon">🍊</span>
+            <span class="logo-text">הודפרי </span>
+        </a>
+        <p class="tagline">הזמנת מוצרים ואירועים</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">דף הבית</a></li>
+            <li><a href="trays.html">מגשי פירות</a></li>
+            <li><a href="events.html">עיצובים ואירועים</a></li>
+            <li><a href="about.html">אודות</a></li>
+            <li><a href="order.html" class="active">הזמנת מוצרים</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="form-container">
+            <h2>טופס הזמנת פירות</h2>
+            <p>אנא מלאו את הפרטים הבאים ונחזור אליכם בהקדם לאישור ההזמנה.</p><br>
+
+מה             <form action="thanks.html" method="GET">
+                <div class="form-group">
+                    <label for="fullname">שם מלא *</label>
+                    <input type="text" id="fullname" name="fullname" required placeholder="ישראל ישראלי">
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">טלפון להתקשרות *</label>
+                    <input type="tel" id="phone" name="phone" required pattern="[0-9]{9,10}" placeholder="0501234567">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">דואר אלקטרוני *</label>
+                    <input type="email" id="email" name="email" required placeholder="example@mail.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="product">בחירת מוצר *</label>
+                    <select id="product" name="product" required>
+                        <option value="">-- בחר מוצר מהרשימה --</option>
+                        <option value="מגש פרימיום זוגי">מגש פרימיום זוגי (₪240)</option>
+                        <option value="מגש ענק משפחתי">מגש ענק משפחתי (₪380)</option>
+                        <option value="סלסלת פירות יוקרתית">סלסלת פירות יוקרתית (₪310)</option>
+                        <option value="בר פירות לאירוע">בר פירות מעוצב לאירוע</option>
+                        <option value="גילוף אבטיח">גילוף אבטיח מותאם אישית (₪220)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="order-date">תאריך אספקה מבוקש *</label>
+                    <input type="date" id="order-date" name="order-date" required>
+                </div>
+
+                <div class="form-group">
+                    <label>סוג המשלוח:</label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="delivery" value="משלוח עד הבית" checked> משלוח עד הבית</label>
+                        <label><input type="radio" name="delivery" value="איסוף עצמי"> איסוף עצמי</label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>תוספות מיוחדות:</label>
+                    <div class="checkbox-group">
+                        <label><input type="checkbox" name="addons" value="בלון הליום"> בלון הליום</label>
+                        <label><input type="checkbox" name="addons" value="כרטיס ברכה"> כרטיס ברכה</label>
+                        <label><input type="checkbox" name="addons" value=" זר פרחים"> זר פרחים</label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="notes">הערות ובקשות מיוחדות</label>
+                    <textarea id="notes" name="notes" rows="4" placeholder="כתוביות לחריטה, רגישויות וכדומה..."></textarea>
+                </div>
+
+                <div class="form-buttons">
+                    <button type="submit" class="btn">שלח הזמנה</button>
+                    <button type="reset" class="btn btn-reset">איפוס טופס</button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <aside>
+        <h3>זמני משלוח</h3>
+        <p>משלוחים מבוצעים בימים א'-ה' בין השעות 08:00 ל-20:00, ובימי שישי עד 11:00.</p>
+    </aside>
+
+    <footer>
+        <p>&copy; תשפ"ז הודפרי- כל הזכויות שמורות</p>
+        <p><a href="about.html">אודות החברה</a></p>
+    </footer>
+</body>
+</html>

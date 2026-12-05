@@ -1,0 +1,13 @@
+.thanks-card {
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: center;    /* כל הטקסטים והאלמנטים שבתוך הכרטיס לאמצע */
+    max-width: 600px;
+    margin: 40px auto;
+}
+.icon-check {
+    font-size: 4rem;
+    color: var(--secondary-color);
+}

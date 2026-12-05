@@ -1,0 +1,46 @@
+.form-container {
+           background: white;
+           padding: 30px;
+           border-radius: 10px;
+           box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+           max-width: 700px;
+           margin: 0 auto;
+       }
+       .form-group {
+           margin-bottom: 20px;
+/* מוסיף רווח של 20 פיקסלים מתחת לכל שדה בטופס, כדי ששדות לא ייצמדו זה לזה */
+       }
+       .form-group label {
+           display: block;/* מעל שדה הקלט ולא ליד-הכיתובשם מלא..*/
+           margin-bottom: 6px;
+           font-weight: bold; 
+       }
+       .form-group input[type="text"],
+       .form-group input[type="tel"],
+       .form-group input[type="email"],
+       .form-group input[type="date"],
+       .form-group select,
+       .form-group textarea {
+           width: 100%;
+           padding: 10px;
+           border: 1px solid #ccc; /* סגרת עדינה בצבע אפור בהיר */
+           border-radius: 6px;
+           font-size: 1rem;
+       }
+       .checkbox-group, .radio-group {
+           display: flex;
+           gap: 15px;
+           align-items: center;
+           /* הטקסט ותיבת הסימון יעמדו בדיוק באותו גובה זה מול זה. */
+       }
+       .form-buttons {
+           display: flex; /* כפתורי הטופס זה צד זה */
+           gap: 15px;
+           margin-top: 25px;
+       }
+       .btn-reset {
+           background-color: #777;
+       }
+       .btn-reset:hover {
+           background-color: #555; 
+       }
